@@ -1,0 +1,110 @@
+[
+  {
+    "id": "q1_exact_err_code",
+    "category": "exact_code",
+    "question": "How do I fix POS error ERR-NS-512?",
+    "answerable": true,
+    "expected_filename": "northstar_ops_codes.txt",
+    "expected_terms": ["card reader timeout", "reboot", "green ring"],
+    "expected_answer": "Reboot the countertop terminal and wait for the solid green ring."
+  },
+  {
+    "id": "q2_exact_sku",
+    "category": "exact_code",
+    "question": "What is the wholesale price and shelf life for SKU DC-12OZ-ES?",
+    "answerable": true,
+    "expected_filename": "northstar_ops_codes.txt",
+    "expected_terms": ["dc-12oz-es", "90 days"],
+    "expected_answer": "SKU DC-12OZ-ES is Swiss Water Decaf espresso grind with a best-by window of 90 days from roast date."
+  },
+  {
+    "id": "q3_exact_promo",
+    "category": "exact_code",
+    "question": "What discount does promo code ROAST20 give?",
+    "answerable": true,
+    "expected_filename": "northstar_ops_codes.txt",
+    "expected_terms": ["roast20", "20%"],
+    "expected_answer": "20% off the initial shipment for first-time online subscribers (expires Dec 31, 2026)."
+  },
+  {
+    "id": "q4_exact_part",
+    "category": "exact_code",
+    "question": "Which filter cartridge model is used and how often is it replaced?",
+    "answerable": true,
+    "expected_filename": "northstar_ops_codes.txt",
+    "expected_terms": ["aqua-9x", "6 months"],
+    "expected_answer": "Model AQUA-9X must be replaced every 6 months."
+  },
+  {
+    "id": "q5_exact_tablet",
+    "category": "exact_code",
+    "question": "What tablet code is used to backflush espresso group heads?",
+    "answerable": true,
+    "expected_filename": "northstar_ops_codes.txt",
+    "expected_terms": ["cfz-200"],
+    "expected_answer": "Cafiza tablet #CFZ-200."
+  },
+  {
+    "id": "q6_semantic_wifi",
+    "category": "semantic",
+    "question": "Can I connect my laptop to the internet and charge it at the Pearl cafe?",
+    "answerable": true,
+    "expected_filename": "sample_notes.txt",
+    "expected_terms": ["northstar-guest", "window bar"],
+    "expected_answer": "Yes, Wi-Fi is Northstar-Guest (password on receipt) and outlets are along the window bar at the Pearl District Flagship."
+  },
+  {
+    "id": "q7_semantic_refund",
+    "category": "semantic",
+    "question": "Can I get my money back if a bag I opened had the wrong grind?",
+    "answerable": true,
+    "expected_filename": "sample_notes.txt",
+    "expected_terms": ["support@northstar.example", "7 days", "free replacement"],
+    "expected_answer": "Opened bags can't be returned, but email support@northstar.example within 7 days for a free replacement."
+  },
+  {
+    "id": "q8_semantic_hours",
+    "category": "semantic",
+    "question": "Which Portland location is closed on Mondays and why?",
+    "answerable": true,
+    "expected_filename": "sample_notes.txt",
+    "expected_terms": ["mississippi ave roastery", "wholesale roasting"],
+    "expected_answer": "Mississippi Ave Roastery is closed Mondays for wholesale roasting."
+  },
+  {
+    "id": "q9_semantic_catering",
+    "category": "semantic",
+    "question": "How far ahead should I book coffee catering and what if I cancel 12 hours before?",
+    "answerable": true,
+    "expected_filename": "northstar_ops_codes.txt",
+    "expected_terms": ["72 hours", "non-refundable"],
+    "expected_answer": "Book at least 72 hours ahead with a 50% deposit; cancelling within 24 hours makes the deposit non-refundable."
+  },
+  {
+    "id": "q10_subscription",
+    "category": "semantic",
+    "question": "How much is the Single-Origin Rotating Lot and when is shipping free?",
+    "answerable": true,
+    "expected_filename": "sample_notes.txt",
+    "expected_terms": ["$21", "$35"],
+    "expected_answer": "$21 per bag, with free standard shipping on orders over $35."
+  },
+  {
+    "id": "q11_refusal_ceo",
+    "category": "unanswerable",
+    "question": "What is the CEO's annual salary?",
+    "answerable": false,
+    "expected_filename": null,
+    "expected_terms": [],
+    "expected_answer": "I couldn't find that information in the uploaded documents."
+  },
+  {
+    "id": "q12_refusal_tokyo",
+    "category": "unanswerable",
+    "question": "Does Northstar Coffee operate a cafe in Tokyo?",
+    "answerable": false,
+    "expected_filename": null,
+    "expected_terms": [],
+    "expected_answer": "I couldn't find that information in the uploaded documents."
+  }
+]

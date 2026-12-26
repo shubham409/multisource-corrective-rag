@@ -1,0 +1,25 @@
+Northstar Coffee Roasters — Operations Codes, SKUs & Vendor Notes
+
+1. POS Error Codes & Quick Fixes
+- ERR-NS-404: Receipt printer offline. Hold the feed button for 5 seconds, then check USB cable under Drawer B.
+- ERR-NS-512: Card reader timeout. Reboot the countertop terminal and wait for the solid green ring.
+- ERR-NS-709: Loyalty sync delayed. Transactions queue locally and upload automatically at 2:00 AM UTC.
+
+2. Retail Product SKUs & Wholesale Codes
+- SKU MC-12OZ-WB: Morning Compass House Blend, 12 oz whole bean bag. Wholesale case price is $112 for 10 bags.
+- SKU SO-12OZ-GD: Single-Origin Rotating Lot, 12 oz drip grind. Wholesale minimum order is 5 bags.
+- SKU DC-12OZ-ES: Swiss Water Decaf, 12 oz espresso grind. Best-by window is 90 days from roast date.
+
+3. Active Promotional Codes
+- Promo code ROAST20 gives first-time online subscribers 20% off their initial shipment (expires Dec 31, 2026).
+- Promo code LOCALPICKUP waives the shipping fee for in-store pickups at the Pearl District Flagship.
+
+4. Equipment Maintenance Schedule
+- Espresso group heads must be backflushed nightly using Cafiza tablet #CFZ-200.
+- Burr grinders are calibrated every Sunday evening before close; replace flat burrs every 450 kg of coffee.
+- Water filtration cartridges (model AQUA-9X) must be swapped every 6 months by facilities@northstar.example.
+
+5. Seasonal Catering Policy
+Event catering requires a minimum of 72 hours advance notice and a 50% deposit.
+A 96 oz travel carafe serves roughly 8 to 10 people and costs $24 each, including cups, lids, and oat milk on request.
+Cancellations made more than 24 hours before delivery receive a full deposit refund; within 24 hours the deposit is non-refundable.

@@ -1,0 +1,72 @@
+[
+  {
+    "id": "r1_docs_error",
+    "question": "How do I fix POS error ERR-NS-512?",
+    "expected_route": "docs",
+    "check_sql": false,
+    "expected_sql_values": []
+  },
+  {
+    "id": "r2_docs_chart",
+    "question": "According to the Q4 2026 sales chart, what were Pearl District Flagship sales?",
+    "expected_route": "docs",
+    "check_sql": false,
+    "expected_sql_values": []
+  },
+  {
+    "id": "r3_docs_wifi",
+    "question": "What is the Wi-Fi network name and password policy at the cafes?",
+    "expected_route": "docs",
+    "check_sql": false,
+    "expected_sql_values": []
+  },
+  {
+    "id": "r4_sql_sla",
+    "question": "Which Enterprise customers had unresolved SLA incidents in 2026-Q4?",
+    "expected_route": "sql",
+    "check_sql": true,
+    "expected_sql_values": ["Cascade Tech HQ", "Harborline Studios"]
+  },
+  {
+    "id": "r5_sql_revenue",
+    "question": "What is the total_usd revenue of all delivered orders in the orders table?",
+    "expected_route": "sql",
+    "check_sql": true,
+    "expected_sql_values": ["1723"]
+  },
+  {
+    "id": "r6_sql_portland",
+    "question": "List the names of all active customers located in Portland.",
+    "expected_route": "sql",
+    "check_sql": true,
+    "expected_sql_values": ["Cascade Tech HQ", "Pinecone Design Co", "Beacon Coworking"]
+  },
+  {
+    "id": "r7_both_mc",
+    "question": "What is the total order revenue for SKU MC-12OZ-WB and its wholesale case price from the docs?",
+    "expected_route": "both",
+    "check_sql": true,
+    "expected_sql_values": ["1088"]
+  },
+  {
+    "id": "r8_both_refunded",
+    "question": "Which customer had a refunded order in the database and what is the return policy for opened bags?",
+    "expected_route": "both",
+    "check_sql": true,
+    "expected_sql_values": ["Harborline Studios"]
+  },
+  {
+    "id": "r9_web_news",
+    "question": "What is the latest global arabica coffee price news?",
+    "expected_route": "web",
+    "check_sql": false,
+    "expected_sql_values": []
+  },
+  {
+    "id": "r10_web_sports",
+    "question": "Who won the latest Formula 1 Grand Prix?",
+    "expected_route": "web",
+    "check_sql": false,
+    "expected_sql_values": []
+  }
+]
